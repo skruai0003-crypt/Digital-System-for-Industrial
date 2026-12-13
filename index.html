@@ -795,6 +795,74 @@
     </div>
   </footer>
 
+  <!-- ======================================================================
+       9. Offline Course Q&A Chatbot Widget
+       ====================================================================== -->
+  <aside class="chatbot-widget" id="chatbotWidget" aria-label="ผู้ช่วยถาม-ตอบรายวิชา 5671311 แบบออฟไลน์">
+    <div class="chatbot-panel" id="chatbotPanel" role="dialog" aria-modal="false" aria-labelledby="chatbotTitle" hidden>
+      <div class="chatbot-header">
+        <div class="chatbot-header-info">
+          <span class="chatbot-avatar" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="8" width="18" height="12" rx="3"/>
+              <path d="M12 2v6M8 14h.01M16 14h.01M9 17h6"/>
+            </svg>
+          </span>
+          <div>
+            <strong id="chatbotTitle">ผู้ช่วยถาม-ตอบ 5671311</strong>
+            <span>Offline • เฉพาะข้อมูลในเว็บไซต์นี้</span>
+          </div>
+        </div>
+        <div class="chatbot-header-actions">
+          <button type="button" class="chatbot-icon-btn" id="chatbotClear" title="เริ่มสนทนาใหม่" aria-label="เริ่มสนทนาใหม่">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+              <path d="M3 3v5h5"/>
+            </svg>
+          </button>
+          <button type="button" class="chatbot-icon-btn" id="chatbotClose" title="ปิดหน้าต่างแชท" aria-label="ปิดหน้าต่างแชท">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <line x1="18" y1="6" x2="6" y2="18"/>
+              <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="chatbot-messages" id="chatbotMessages" aria-live="polite"></div>
+
+      <div class="chatbot-chips" id="chatbotChips" aria-label="คำถามแนะนำ">
+        <button type="button" class="chat-chip" data-q="ข้อมูลรายวิชาและหน่วยกิต">ข้อมูลรายวิชา</button>
+        <button type="button" class="chat-chip" data-q="อาจารย์ผู้สอนและสถานที่เรียน">อาจารย์ &amp; ห้องเรียน</button>
+        <button type="button" class="chat-chip" data-q="เกณฑ์ตัดเกรดและสัดส่วนคะแนน">เกณฑ์ตัดเกรด</button>
+        <button type="button" class="chat-chip" data-q="สรุป CLO1 CLO2 CLO3">CLO รายวิชา</button>
+        <button type="button" class="chat-chip" data-q="สอบกลางภาคและปลายภาคสัปดาห์ไหน">ตารางสอบ</button>
+        <button type="button" class="chat-chip" data-q="ห้องทดลองดิจิทัลมีอะไรบ้าง">ห้องทดลอง &amp; VHDL</button>
+      </div>
+
+      <form class="chatbot-form" id="chatbotForm">
+        <label for="chatbotInput" class="sr-only">พิมพ์คำถามเกี่ยวกับรายวิชา 5671311</label>
+        <input type="text" id="chatbotInput" class="chatbot-input" placeholder="ถามเกี่ยวกับวิชา 5671311 เช่น สัปดาห์ที่ 6..." autocomplete="off">
+        <button type="submit" class="chatbot-send" aria-label="ส่งคำถาม">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M22 2L11 13"/>
+            <path d="M22 2L15 22L11 13L2 9L22 2Z"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+
+    <button type="button" class="chatbot-fab" id="chatbotToggle" aria-expanded="false" aria-controls="chatbotPanel">
+      <span class="chatbot-fab-icon" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+        </svg>
+      </span>
+      <span class="chatbot-fab-label">ถาม-ตอบรายวิชา</span>
+    </button>
+  </aside>
+
   <script src="js/main.js"></script>
+  <script src="js/chatbot.js"></script>
 </body>
 </html>
