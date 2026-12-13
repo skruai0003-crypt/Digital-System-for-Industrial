@@ -140,17 +140,17 @@
       keywords: [
         "ห้องทดลอง", "เครื่องมือ", "lab", "แปลงเลขฐาน", "binary", "bcd", "gray code",
         "hexadecimal", "logic gate", "truth table", "de morgan", "k-map", "karnaugh",
-        "sop", "minterm", "simulator", "จำลอง"
+        "sop", "minterm", "simulator", "จำลอง", "วิดีโอ", "vdo", "video", "คลิปสอน", "mp4"
       ],
       answer:
-        "<strong>ห้องทดลองดิจิทัลโต้ตอบบนเว็บไซต์ (4 เครื่องมือ):</strong><ul>" +
-        "<li><strong>1. ตัวแปลงระบบเลขฐาน (สัปดาห์ที่ 1):</strong> แปลง Decimal (0–255) ↔ 8-bit Binary ↔ Hexadecimal ↔ BCD (8421) ↔ Gray Code พร้อมคลิกสลับบิต LED 8 บิต</li>" +
+        "<strong>ห้องทดลองดิจิทัลโต้ตอบและวิดีโอสอนบนเว็บไซต์ (4 เครื่องมือ):</strong><ul>" +
+        "<li><strong>1. ตัวแปลงระบบเลขฐาน + วิดีโอสอน (สัปดาห์ที่ 1):</strong> แปลง Decimal (0–255) ↔ 8-bit Binary ↔ Hexadecimal ↔ BCD (8421) ↔ Gray Code พร้อมคลิกสลับบิต LED 8 บิต และมี<strong>วิดีโอสอนบรรยายไทย (1080p MP4)</strong> ฝังอยู่ด้านล่าง</li>" +
         "<li><strong>2. จำลอง Logic Gates (สัปดาห์ที่ 2):</strong> ทดลองเปลี่ยน Input A/B สำหรับ AND, OR, NOT, NAND, NOR, XOR, XNOR ดูแผนภาพ SVG สมการ De Morgan และ Truth Table แบบเรียลไทม์</li>" +
         "<li><strong>3. ฝึก K-Map 3 ตัวแปร (สัปดาห์ที่ 3):</strong> คลิกสลับค่า Minterm (m0–m7) เพื่อหาสมการลดรูป SOP อัตโนมัติ</li>" +
         "<li><strong>4. คลังโค้ด VHDL (สัปดาห์ที่ 6, 7, 11, 13):</strong> ดูและคัดลอกโค้ด VHDL 5 ตัวอย่าง</li>" +
         "</ul>",
-      link: "#lab-tools",
-      linkLabel: "ไปที่ห้องทดลองดิจิทัล"
+      link: "#week1-video",
+      linkLabel: "ไปที่ห้องทดลองและวิดีโอสอน"
     },
     {
       id: "vhdl",
