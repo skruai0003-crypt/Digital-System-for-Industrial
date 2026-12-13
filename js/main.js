@@ -401,16 +401,32 @@
   const labTabBtns = document.querySelectorAll(".lab-tab-btn");
   const labPanels = document.querySelectorAll(".lab-panel");
 
+  function activateLabTab(targetId) {
+    if (!targetId) return;
+    labTabBtns.forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-lab") === targetId);
+    });
+    labPanels.forEach((p) => {
+      p.classList.toggle("active", p.id === targetId);
+    });
+  }
+
   labTabBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
-      const targetId = btn.getAttribute("data-lab");
-      labTabBtns.forEach((b) => b.classList.remove("active"));
-      labPanels.forEach((p) => p.classList.remove("active"));
-      btn.classList.add("active");
-      const target = document.getElementById(targetId);
-      if (target) target.classList.add("active");
+      activateLabTab(btn.getAttribute("data-lab"));
     });
   });
+
+  document.addEventListener("click", (e) => {
+    const link = e.target.closest('a[href="#week1-video"]');
+    if (link) {
+      activateLabTab("tab-radix");
+    }
+  });
+
+  if (window.location.hash === "#week1-video") {
+    activateLabTab("tab-radix");
+  }
 
   // ------------------------------------------------------------------------
   // 4. Lab 1: Radix, BCD & Gray Code Converter
