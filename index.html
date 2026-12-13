@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="เว็บไซต์สื่อการเรียนรู้รายวิชา 5671311 ระบบดิจิตอลสำหรับอุตสาหกรรม (Digital System for Industrial) คณะเทคโนโลยีอุตสาหกรรม มหาวิทยาลัยราชภัฏสงขลา">
+  <title>5671311 ระบบดิจิตอลสำหรับอุตสาหกรรม | คณะเทคโนโลยีอุตสาหกรรม มรภ.สงขลา</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Kanit:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ======================================================================
+       1. Navigation Bar
+       ====================================================================== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="7" y="7" width="10" height="10" rx="2"/>
+            <path d="M9 2v5M15 2v5M9 17v5M15 17v5M2 9h5M2 15h5M17 9h5M17 15h5"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">5671311 ระบบดิจิตอลสำหรับอุตสาหกรรม</span>
+          <span class="brand-sub">คณะเทคโนโลยีอุตสาหกรรม • มรภ.สงขลา</span>
+        </span>
+      </a>
+
+      <nav aria-label="เมนูหลัก">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="active">หน้าแรก</a></li>
+          <li><a href="#overview">ภาพรวมรายวิชา</a></li>
+          <li><a href="#teaching-plan">แผนการสอน 17 สัปดาห์</a></li>
+          <li><a href="#lab-tools">ห้องทดลองดิจิทัล</a></li>
+          <li><a href="#quiz">แบบทดสอบ</a></li>
+          <li><a href="#resources">คลังอ้างอิง &amp; IC</a></li>
+          <li><a href="#contact">ติดต่อผู้สอน</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="สลับโหมดสีสว่างและมืด" title="สลับโหมดสว่าง/มืด">
+          <svg id="iconSun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="iconMoon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="เปิดเมนูนำทาง">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         2. Hero Section
+         ==================================================================== -->
+    <section class="hero" id="home">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div>
+          <div class="hero-pill">
+            <span class="dot"></span>
+            รหัสวิชา 5671311 • หน่วยกิต 2(2-0-4) • อส.บ. เทคโนโลยีสารสนเทศและไอโอที (ต่อเนื่อง)
+          </div>
+
+          <h1>รายวิชา<span>ระบบดิจิตอลสำหรับอุตสาหกรรม</span></h1>
+          <p class="hero-subtitle">
+            Digital System for Industrial — คณะเทคโนโลยีอุตสาหกรรม มหาวิทยาลัยราชภัฏสงขลา
+            เรียนรู้การออกแบบวงจรลอจิก วงจรคอมไบเนชัน วงจรซีเควนเชียล ฟลิปฟลอป วงจรนับ รีจิสเตอร์
+            และการเขียนภาษา VHDL ลงบน FPGA เพื่อประยุกต์ใช้ในระบบควบคุมและงานอุตสาหกรรมยุค IoT
+          </p>
+
+          <div class="hero-cta">
+            <a href="#teaching-plan" class="btn btn-primary">
+              สำรวจแผนการสอน 17 สัปดาห์
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M5 12h14m-7-7 7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#lab-tools" class="btn btn-outline-light">
+              ทดลอง Logic &amp; VHDL Lab
+            </a>
+            <a href="SK-OBE3%205671311%20%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%94%E0%B8%B4%E0%B8%88%E0%B8%B4%E0%B8%95%E0%B8%AD%E0%B8%A5%E0%B8%AA%E0%B8%B3%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AD%E0%B8%B8%E0%B8%95%E0%B8%AA%E0%B8%B2%E0%B8%AB%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1.pdf" class="btn btn-outline-light" target="_blank" rel="noopener">
+              เปิดเอกสาร มคอ.3 (PDF)
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <strong>17 สัปดาห์</strong>
+              <span>บรรยาย 30 ชม. • ศึกษาเอง 60 ชม.</span>
+            </div>
+            <div class="hero-meta-item">
+              <strong>ห้อง 74-506</strong>
+              <span>ตึก 74 คณะเทคโนโลยีอุตสาหกรรม</span>
+            </div>
+            <div class="hero-meta-item">
+              <strong>5671312</strong>
+              <span>วิชาควบคู่: ปฏิบัติการระบบดิจิตอลฯ</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Digital Logic & FPGA Pipeline SVG -->
+        <div class="hero-visual">
+          <div class="hero-visual-header">
+            <span>5671311 // DIGITAL SYSTEM ARCHITECTURE</span>
+            <span class="status-badge">● CLK ACTIVE • VHDL/FPGA</span>
+          </div>
+          <svg class="hero-schematic" viewBox="0 0 430 275" role="img" aria-label="แผนผังสถาปัตยกรรมระบบดิจิตอลสำหรับอุตสาหกรรมตั้งแต่ลอจิกเกต วงจรซีเควนเชียล ไปจนถึง FPGA">
+            <defs>
+              <pattern id="digitalGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+                <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(56,189,248,0.08)" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect width="430" height="275" fill="url(#digitalGrid)"/>
+
+            <!-- Input Signal Lines -->
+            <g stroke="#38bdf8" stroke-width="2" fill="none">
+              <path d="M 20 62 L 62 62 L 62 72 L 96 72"/>
+              <path d="M 20 96 L 96 96"/>
+              <path d="M 20 144 L 96 144"/>
+              <path d="M 20 198 L 96 198"/>
+            </g>
+            <g font-family="JetBrains Mono, monospace" font-size="10" fill="#94a3b8">
+              <text x="20" y="54">IN_A</text>
+              <text x="20" y="90">IN_B</text>
+              <text x="20" y="138">CLK ⎍</text>
+              <text x="20" y="192">RST</text>
+            </g>
+
+            <!-- Combinational Logic Block -->
+            <rect x="96" y="48" width="118" height="72" rx="8" fill="#131c31" stroke="#38bdf8" stroke-width="1.8"/>
+            <text x="155" y="72" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">COMBINATIONAL</text>
+            <text x="155" y="90" text-anchor="middle" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="9.5">Gates / K-Map</text>
+            <text x="155" y="106" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="9">MUX • DEC • ADD</text>
+
+            <!-- Sequential / FSM Block -->
+            <rect x="96" y="138" width="118" height="82" rx="8" fill="#131c31" stroke="#2dd4bf" stroke-width="1.8"/>
+            <text x="155" y="162" text-anchor="middle" fill="#2dd4bf" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">SEQUENTIAL / FSM</text>
+            <text x="155" y="180" text-anchor="middle" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="9.5">Flip-Flop • Counter</text>
+            <text x="155" y="196" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="9">Mealy / Moore</text>
+            <text x="155" y="211" text-anchor="middle" fill="#fbbf24" font-family="JetBrains Mono, monospace" font-size="8.5">SISO / SIPO / PISO</text>
+
+            <!-- Bus connections -->
+            <g stroke="#2dd4bf" stroke-width="2" fill="none">
+              <path d="M 214 84 L 252 84 L 252 115 L 274 115"/>
+              <path d="M 214 179 L 252 179 L 252 145 L 274 145"/>
+            </g>
+
+            <!-- FPGA Core -->
+            <rect x="274" y="64" width="132" height="140" rx="10" fill="#0f172a" stroke="#fbbf24" stroke-width="2"/>
+            <!-- Pins -->
+            <g stroke="#fbbf24" stroke-width="2">
+              <line x1="298" y1="54" x2="298" y2="64"/>
+              <line x1="322" y1="54" x2="322" y2="64"/>
+              <line x1="346" y1="54" x2="346" y2="64"/>
+              <line x1="370" y1="54" x2="370" y2="64"/>
+              <line x1="298" y1="204" x2="298" y2="214"/>
+              <line x1="322" y1="204" x2="322" y2="214"/>
+              <line x1="346" y1="204" x2="346" y2="214"/>
+              <line x1="370" y1="204" x2="370" y2="214"/>
+            </g>
+            <text x="340" y="92" text-anchor="middle" fill="#fbbf24" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">VHDL / FPGA</text>
+            <rect x="290" y="104" width="100" height="34" rx="5" fill="#1e293b" stroke="#38bdf8"/>
+            <text x="340" y="125" text-anchor="middle" fill="#f8fafc" font-family="JetBrains Mono, monospace" font-size="9.5">ROM / RAM / LUT</text>
+            <rect x="290" y="148" width="100" height="40" rx="5" fill="#1e293b" stroke="#10b981"/>
+            <text x="340" y="165" text-anchor="middle" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="9.5">INDUSTRIAL CTRL</text>
+            <text x="340" y="180" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="8.5">7-SEG • COUNTER</text>
+
+            <!-- Timing Waveform Strip -->
+            <path d="M 24 246 H 52 V 230 H 80 V 246 H 108 V 230 H 136 V 246 H 164 V 230 H 192 V 246 H 220 V 230 H 248 V 246 H 406"
+                  fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+            <text x="262" y="238" fill="#7dd3fc" font-family="JetBrains Mono, monospace" font-size="9">SYNC WAVEFORM • TESTBENCH OK</text>
+          </svg>
+          <div class="hero-visual-footer">
+            <span>ชั้นปีที่ 4 • ภาคการศึกษาที่ 1/2569</span>
+            <span>Songkhla Rajabhat Univ.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. Course Overview, CLOs & Assessment (SK-OBE3)
+         ==================================================================== -->
+    <section class="section" id="overview">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">SK-OBE3 Course Specification</span>
+          <h2>ภาพรวมรายวิชา ผลลัพธ์การเรียนรู้ และการประเมินผล</h2>
+          <p>อ้างอิงตามรายละเอียดของรายวิชา (SK-OBE3) หลักสูตรอุตสาหกรรมศาสตรบัณฑิต สาขาวิชาเทคโนโลยีสารสนเทศและไอโอที (ต่อเนื่อง)</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>
+              <span class="card-icon" aria-hidden="true">📋</span>
+              ข้อมูลทั่วไปของรายวิชา
+            </h3>
+            <table class="info-table">
+              <tbody>
+                <tr>
+                  <th>รหัสและชื่อรายวิชา</th>
+                  <td>5671311 ระบบดิจิตอลสำหรับอุตสาหกรรม<br><small>Digital System for Industrial</small></td>
+                </tr>
+                <tr>
+                  <th>จำนวนหน่วยกิต</th>
+                  <td>2(2-0-4) — บรรยาย 30 ชม. / ศึกษาด้วยตนเอง 60 ชม.</td>
+                </tr>
+                <tr>
+                  <th>หมวดวิชา</th>
+                  <td>หมวดวิชาเฉพาะ (เฉพาะด้าน เลือก)</td>
+                </tr>
+                <tr>
+                  <th>ชั้นปี / ภาคการศึกษา</th>
+                  <td>ชั้นปีที่ 4 • ภาคการศึกษาที่ 1 ปีการศึกษา 2569</td>
+                </tr>
+                <tr>
+                  <th>วิชาที่ต้องเรียนมาก่อน</th>
+                  <td>ไม่มี (Prerequisite: None)</td>
+                </tr>
+                <tr>
+                  <th>วิชาที่ต้องเรียนควบคู่กัน</th>
+                  <td>5671312 ปฏิบัติการระบบดิจิตอลสำหรับอุตสาหกรรม 1(0-2-1)</td>
+                </tr>
+                <tr>
+                  <th>สถานที่เรียน</th>
+                  <td>ตึก 74 ห้อง 74-506 คณะเทคโนโลยีอุตสาหกรรม มรภ.สงขลา</td>
+                </tr>
+                <tr>
+                  <th>อาจารย์ผู้รับผิดชอบ / ผู้สอน</th>
+                  <td>อ.ดร.ต่วนนูรีซันน์ สุกิจจานันท์ (ผู้รับผิดชอบ) • ผศ.เสกสรร ชะนะ (ผู้สอน)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="card">
+            <h3>
+              <span class="card-icon" aria-hidden="true">🎯</span>
+              คำอธิบาย จุดมุ่งหมาย และวัตถุประสงค์
+            </h3>
+            <p>
+              <strong>คำอธิบายรายวิชา:</strong> การออกแบบวงจรลอจิก การใช้ภาษาวีเอชดีแอล (VHDL) ในการออกแบบวงจรคอมไบเนชัน
+              วงจรฟลิปฟลอป วงจรซีเควนเชียล วงจรนับ วงจรซีเควนเชียลแบบซิงโครนัสและอะซิงโครนัส วงจรมัลติเพล็กซ์
+              วงจรเข้ารหัส วงจรถอดรหัส และการออกแบบระบบดิจิทัลโดยใช้วงจรรวม ฝึกปฏิบัติตามเนื้อหาและประยุกต์ใช้วงจรดิจิตอลในงานอุตสาหกรรม
+            </p>
+            <p>
+              <strong>จุดมุ่งหมาย:</strong> มุ่งเน้นให้นักศึกษาเข้าใจหลักการออกแบบวงจรลอจิกและระบบดิจิตอล สามารถประยุกต์ใช้ภาษา VHDL
+              ออกแบบวงจรคอมไบเนชันและซีเควนเชียลเพื่อใช้งานด้านอุตสาหกรรมได้อย่างมีประสิทธิภาพ รวมถึงบูรณาการความรู้กับงานวิจัย
+              บริการวิชาการ และการทำนุบำรุงศิลปวัฒนธรรมเพื่อพัฒนาชุมชนและสังคมอย่างยั่งยืน
+            </p>
+            <ul class="check-list">
+              <li>อธิบายหลักการ ทฤษฎี และส่วนประกอบของระบบดิจิตอลสำหรับงานอุตสาหกรรมได้</li>
+              <li>ออกแบบวงจรดิจิตอลด้วยภาษา VHDL ทั้งวงจรคอมไบเนชันและวงจรซีเควนเชียลได้</li>
+              <li>ประยุกต์ใช้วงจรดิจิตอลในงานอุตสาหกรรมได้อย่างเหมาะสม</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- CLOs -->
+        <div class="clo-grid">
+          <article class="clo-card">
+            <div class="clo-header">
+              <span class="clo-tag">CLO 1</span>
+              <span class="clo-weight">40%</span>
+            </div>
+            <h3>ความรู้และทฤษฎีระบบดิจิตอล</h3>
+            <p>มีความรู้และความเข้าใจเกี่ยวกับหลักการและทฤษฎีที่สำคัญของระบบดิจิตอล วงจรลอจิก วงจรคอมไบเนชัน และวงจรซีเควนเชียลในงานอุตสาหกรรม</p>
+            <div class="clo-meta">
+              <strong>การสอน:</strong> Interactive Lecture, Think-Pair-Share, Research Integration<br>
+              <strong>การวัดผล:</strong> สอบกลางภาค (30%) + ส่วนร่วมในชั้นเรียน (10%) • สัปดาห์ที่ 9 &amp; ตลอดภาค
+            </div>
+          </article>
+
+          <article class="clo-card clo-2">
+            <div class="clo-header">
+              <span class="clo-tag">CLO 2</span>
+              <span class="clo-weight">40%</span>
+            </div>
+            <h3>การออกแบบด้วย VHDL และ IC</h3>
+            <p>สามารถออกแบบและแก้ปัญหาระบบดิจิตอลสำหรับอุตสาหกรรม โดยใช้ภาษา VHDL และวงจรรวม (IC) ได้อย่างเป็นระบบ</p>
+            <div class="clo-meta">
+              <strong>การสอน:</strong> Demonstration &amp; Workshop, Problem-based Learning (PBL)<br>
+              <strong>การวัดผล:</strong> สอบปลายภาค (25%) + ใบงาน/โครงงาน (15%) • สัปดาห์ที่ 7, 11, 14–17
+            </div>
+          </article>
+
+          <article class="clo-card clo-3">
+            <div class="clo-header">
+              <span class="clo-tag">CLO 3</span>
+              <span class="clo-weight">20%</span>
+            </div>
+            <h3>การประยุกต์ใช้ในงานอุตสาหกรรม</h3>
+            <p>สามารถประยุกต์ใช้วงจรดิจิตอลในงานอุตสาหกรรม และสามารถบอกส่วนประกอบของระบบดิจิตอลได้อย่างถูกต้อง</p>
+            <div class="clo-meta">
+              <strong>การสอน:</strong> Case Study Analysis, Inquiry-based Learning<br>
+              <strong>การวัดผล:</strong> สอบกลางภาค (15%) + Quiz/นำเสนอหน้าชั้นเรียน (5%) • สัปดาห์ที่ 9 &amp; ตลอดภาค
+            </div>
+          </article>
+        </div>
+
+        <!-- Assessment & Grading -->
+        <div class="grading-layout">
+          <div class="card">
+            <h3>
+              <span class="card-icon" aria-hidden="true">📊</span>
+              สัดส่วนการประเมินผลและการพัฒนาการเรียนรู้
+            </h3>
+            <p style="font-size:0.93rem; color:var(--text-muted);">
+              <strong>การประเมินเพื่อพัฒนาการเรียนรู้ (Formative):</strong> แบบทดสอบก่อนเรียน (Pre-test), สังเกตพฤติกรรมระหว่างกิจกรรม Active Learning,
+              ทักษะปฏิบัติ Workshop ออกแบบวงจร/เขียน VHDL, คำถามตรวจสอบความเข้าใจระหว่างสอน และความก้าวหน้าของใบงานรายสัปดาห์
+            </p>
+            <div class="progress-bar-group">
+              <div>
+                <div class="progress-label"><span>สอบกลางภาค (CLO1 30% + CLO3 15%)</span><span>45%</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width: 45%;"></div></div>
+              </div>
+              <div>
+                <div class="progress-label"><span>สอบปลายภาค (CLO2)</span><span>25%</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width: 25%;"></div></div>
+              </div>
+              <div>
+                <div class="progress-label"><span>ใบงานภาคออกแบบและรายงานโครงงาน (CLO2)</span><span>15%</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width: 15%;"></div></div>
+              </div>
+              <div>
+                <div class="progress-label"><span>ถาม-ตอบ / การมีส่วนร่วมในชั้นเรียน (CLO1)</span><span>10%</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width: 10%;"></div></div>
+              </div>
+              <div>
+                <div class="progress-label"><span>แบบทดสอบย่อย (Quiz) และนำเสนอหน้าชั้น (CLO3)</span><span>5%</span></div>
+                <div class="progress-track"><div class="progress-fill" style="width: 5%;"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>
+              <span class="card-icon" aria-hidden="true">🏅</span>
+              เกณฑ์การตัดเกรด (อิงเกณฑ์) และการอุทธรณ์
+            </h3>
+            <div class="grade-grid">
+              <div class="grade-box"><strong>A</strong><span>80 ขึ้นไป</span></div>
+              <div class="grade-box"><strong>B+</strong><span>75–79*</span></div>
+              <div class="grade-box"><strong>B</strong><span>70–74</span></div>
+              <div class="grade-box"><strong>C+</strong><span>65–69</span></div>
+              <div class="grade-box"><strong>C</strong><span>60–64</span></div>
+              <div class="grade-box"><strong>D+</strong><span>55–59</span></div>
+              <div class="grade-box"><strong>D</strong><span>50–54</span></div>
+              <div class="grade-box grade-fail"><strong>E</strong><span>ต่ำกว่า 50</span></div>
+            </div>
+            <p style="font-size:0.82rem; color:var(--text-muted); margin-top:10px;">
+              *หมายเหตุ: ในเอกสาร SK-OBE3 ต้นฉบับระบุช่วงคะแนน B+ เป็น 75–80 และ A เป็น 80 คะแนนขึ้นไป<br>
+              <strong>การอุทธรณ์ผลการเรียน:</strong> ผู้เรียนยื่นคำร้องได้ภายใน 15 วันหลังประกาศผลคะแนน คณะแต่งตั้งกรรมการพิจารณาให้แล้วเสร็จภายใน 30 วันและแจ้งผลแก่ผู้เรียน
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. 17-Week Teaching Plan
+         ==================================================================== -->
+    <section class="section section-alt" id="teaching-plan">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Teaching Plan • 17 Weeks</span>
+          <h2>แผนการสอนและกิจกรรม Active Learning รายสัปดาห์</h2>
+          <p>ค้นหาหัวข้อเรียน กรองตามช่วงก่อน/หลังกลางภาค ดูวิธีสอนเชิงรุก และสื่อการเรียนรู้ที่ใช้ในแต่ละสัปดาห์</p>
+        </div>
+
+        <div class="plan-controls">
+          <div class="filter-tabs" role="tablist" aria-label="กรองสัปดาห์การสอน">
+            <button type="button" class="filter-btn active" data-filter="all">ทั้งหมด (17 สัปดาห์)</button>
+            <button type="button" class="filter-btn" data-filter="pre">ก่อนกลางภาค (สัปดาห์ 1–8)</button>
+            <button type="button" class="filter-btn" data-filter="post">หลังกลางภาค (สัปดาห์ 10–16)</button>
+            <button type="button" class="filter-btn" data-filter="exam">สอบกลางภาค / ปลายภาค</button>
+          </div>
+          <div class="search-input-wrap">
+            <label for="weekSearch" class="sr-only">ค้นหาหัวข้อในแผนการสอน</label>
+            <input type="search" id="weekSearch" class="search-input" placeholder="ค้นหาหัวข้อ เช่น VHDL, K-Map, Flip-Flop, FPGA...">
+          </div>
+        </div>
+
+        <div class="weeks-grid" id="weeksGrid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. Interactive Digital Lab Tools
+         ==================================================================== -->
+    <section class="section" id="lab-tools">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Interactive Digital Lab</span>
+          <h2>ห้องทดลองดิจิทัลและตัวอย่างโค้ด VHDL</h2>
+          <p>เครื่องมือประกอบการเรียนรู้แบบโต้ตอบสำหรับฝึกทักษะเลขฐาน รหัสดิจิตอล ลอจิกเกต K-Map และภาษา VHDL</p>
+        </div>
+
+        <div class="lab-tabs" role="tablist" aria-label="เครื่องมือห้องทดลองดิจิทัล">
+          <button type="button" class="lab-tab-btn active" data-lab="tab-radix">1. แปลงเลขฐาน &amp; รหัสดิจิตอล</button>
+          <button type="button" class="lab-tab-btn" data-lab="tab-gates">2. จำลอง Logic Gates &amp; Truth Table</button>
+          <button type="button" class="lab-tab-btn" data-lab="tab-kmap">3. ฝึก K-Map (2-3 ตัวแปร)</button>
+          <button type="button" class="lab-tab-btn" data-lab="tab-vhdl">4. คลังโค้ด VHDL ตัวอย่าง</button>
+        </div>
+
+        <!-- Lab 1: Radix & Code Converter -->
+        <div class="card lab-panel active" id="tab-radix">
+          <h3><span class="card-icon" aria-hidden="true">01</span>ตัวแปลงระบบเลขฐาน Binary, BCD และ Gray Code (สัปดาห์ที่ 1)</h3>
+          <p style="color:var(--text-muted); font-size:0.93rem;">ป้อนค่าฐานสิบ (0–255) หรือคลิกสลับบิต LED ด้านล่าง เพื่อดูค่า Binary, Hexadecimal, BCD (8421) และ Gray Code แบบทันที</p>
+          <div class="form-grid">
+            <div class="field">
+              <label for="decInput">ค่าเลขฐานสิบ (Decimal 0–255)</label>
+              <input type="number" id="decInput" min="0" max="255" value="13">
+            </div>
+            <div class="field">
+              <label for="binInput">ค่าเลขฐานสอง 8-bit (Binary)</label>
+              <input type="text" id="binInput" maxlength="8" value="00001101" placeholder="เช่น 00001101">
+            </div>
+          </div>
+
+          <div class="bit-strip" id="bitStrip" aria-label="สลับค่าบิต 8 บิต"></div>
+
+          <div class="conversion-results">
+            <div class="result-tile"><span>Decimal (ฐาน 10)</span><strong id="resDec">13</strong></div>
+            <div class="result-tile"><span>Binary (ฐาน 2)</span><strong id="resBin">00001101</strong></div>
+            <div class="result-tile"><span>Hexadecimal (ฐาน 16)</span><strong id="resHex">0x0D</strong></div>
+            <div class="result-tile"><span>BCD (8421 Code)</span><strong id="resBcd">0001 0011</strong></div>
+            <div class="result-tile"><span>Gray Code</span><strong id="resGray">00001011</strong></div>
+          </div>
+        </div>
+
+        <!-- Lab 2: Logic Gate Simulator -->
+        <div class="card lab-panel" id="tab-gates">
+          <h3><span class="card-icon" aria-hidden="true">⊕</span>จำลองการทำงานของ Logic Gates และกฎ De Morgan (สัปดาห์ที่ 2)</h3>
+          <div class="gate-sim-grid">
+            <div>
+              <div class="field" style="margin-bottom:14px;">
+                <label for="gateSelect">เลือกชนิด Logic Gate</label>
+                <select id="gateSelect">
+                  <option value="AND">AND Gate (Y = A · B) — IC 74LS08</option>
+                  <option value="OR">OR Gate (Y = A + B) — IC 74LS32</option>
+                  <option value="NOT">NOT Gate / Inverter (Y = A') — IC 74LS04</option>
+                  <option value="NAND">NAND Gate (Y = (A · B)') — IC 74LS00</option>
+                  <option value="NOR">NOR Gate (Y = (A + B)') — IC 74LS02</option>
+                  <option value="XOR">XOR Gate (Y = A ⊕ B) — IC 74LS86</option>
+                  <option value="XNOR">XNOR Gate (Y = (A ⊕ B)') — IC 74LS266</option>
+                </select>
+              </div>
+
+              <div class="gate-controls">
+                <button type="button" class="toggle-switch" id="toggleA">Input A = 0</button>
+                <button type="button" class="toggle-switch" id="toggleB">Input B = 0</button>
+              </div>
+
+              <div class="gate-svg-box">
+                <svg id="gateDiagramSvg" viewBox="0 0 360 150" width="100%" role="img" aria-label="แผนภาพจำลองลอจิกเกตแบบเรียลไทม์"></svg>
+              </div>
+
+              <div class="result-tile">
+                <span>สมการบูลีนและสมมูล De Morgan</span>
+                <strong id="gateFormulaText" style="font-size:0.95rem;">Y = A · B</strong>
+              </div>
+            </div>
+
+            <div>
+              <h4 style="margin-bottom:10px;">ตารางความจริง (Truth Table)</h4>
+              <table class="truth-table" id="gateTruthTable">
+                <thead>
+                  <tr><th>A</th><th>B</th><th>Output (Y)</th></tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lab 3: K-Map Playground -->
+        <div class="card lab-panel" id="tab-kmap">
+          <h3><span class="card-icon" aria-hidden="true">⊞</span>ฝึกจัดกลุ่มและลดรูป Karnaugh Map 3 ตัวแปร (สัปดาห์ที่ 3)</h3>
+          <p style="color:var(--text-muted); font-size:0.93rem;">คลิกที่แต่ละช่อง Minterm (m0–m7) เพื่อสลับค่า 0 / 1 และดูผลลัพธ์สมการ SOP (Sum of Products) ที่ลดรูปแล้ว</p>
+          <div class="kmap-layout">
+            <div>
+              <table class="kmap-table" aria-label="ตาราง Karnaugh Map 3 ตัวแปร A, BC">
+                <thead>
+                  <tr>
+                    <th>A \ BC</th>
+                    <th>00</th>
+                    <th>01</th>
+                    <th>11</th>
+                    <th>10</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th>0</th>
+                    <td><button type="button" class="kmap-cell" data-minterm="0"><span>0</span><small>m0</small></button></td>
+                    <td><button type="button" class="kmap-cell" data-minterm="1"><span>0</span><small>m1</small></button></td>
+                    <td><button type="button" class="kmap-cell" data-minterm="3"><span>0</span><small>m3</small></button></td>
+                    <td><button type="button" class="kmap-cell" data-minterm="2"><span>0</span><small>m2</small></button></td>
+                  </tr>
+                  <tr>
+                    <th>1</th>
+                    <td><button type="button" class="kmap-cell" data-minterm="4"><span>0</span><small>m4</small></button></td>
+                    <td><button type="button" class="kmap-cell" data-minterm="5"><span>0</span><small>m5</small></button></td>
+                    <td><button type="button" class="kmap-cell" data-minterm="7"><span>0</span><small>m7</small></button></td>
+                    <td><button type="button" class="kmap-cell" data-minterm="6"><span>0</span><small>m6</small></button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div>
+              <div class="result-tile" style="margin-bottom:12px;">
+                <span>Minterms ที่เลือก (Σm)</span>
+                <strong id="kmapMinterms">Σm(1, 3, 5, 7)</strong>
+              </div>
+              <div class="result-tile" style="margin-bottom:12px;">
+                <span>สมการลดรูปอย่างง่าย (Simplified SOP)</span>
+                <strong id="kmapResult">F(A,B,C) = C</strong>
+              </div>
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <button type="button" class="btn btn-outline btn-sm" id="kmapPresetCarry">ตัวอย่าง Carry-Out</button>
+                <button type="button" class="btn btn-outline btn-sm" id="kmapReset">ล้างค่าเป็น 0</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lab 4: VHDL Explorer -->
+        <div class="card lab-panel" id="tab-vhdl">
+          <h3><span class="card-icon" aria-hidden="true">&lt;/&gt;</span>คลังโค้ด VHDL สำหรับงานอุตสาหกรรม (สัปดาห์ที่ 6, 7, 11, 13)</h3>
+          <div class="code-toolbar">
+            <div class="field" style="min-width:260px; flex:1;">
+              <label for="vhdlSelect">เลือกตัวอย่างวงจร VHDL</label>
+              <select id="vhdlSelect">
+                <option value="mux">1. 4-to-1 Multiplexer (Behavioral / Case)</option>
+                <option value="adder">2. Full Adder (Dataflow Modeling)</option>
+                <option value="dff">3. D Flip-Flop (Rising-Edge Triggered + Reset)</option>
+                <option value="counter">4. 4-bit Up/Down Industrial Counter</option>
+                <option value="fsm">5. Moore FSM — ระบบนับและคัดแยกชิ้นงาน</option>
+              </select>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" id="copyVhdlBtn" style="align-self:flex-end;">
+              คัดลอกโค้ด VHDL
+            </button>
+          </div>
+          <pre class="code-block"><code id="vhdlCodeDisplay"></code></pre>
+          <p id="vhdlNote" style="margin-top:10px; font-size:0.88rem; color:var(--text-muted);"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. Self-Check Quiz
+         ==================================================================== -->
+    <section class="section section-alt" id="quiz">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Pre-Test &amp; Self-Check</span>
+          <h2>แบบทดสอบทบทวนความรู้ระบบดิจิตอล (10 ข้อ)</h2>
+          <p>ครอบคลุมตั้งแต่ระบบเลขฐาน พีชคณิตบูลีน K-Map, วงจรคอมไบเนชัน ภาษา VHDL, ฟลิปฟลอป, FSM, Counter/Register จนถึง FPGA</p>
+        </div>
+
+        <div class="quiz-box" id="quizContainer"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. Resources, Research Integration & IC Reference
+         ==================================================================== -->
+    <section class="section" id="resources">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Materials &amp; Research Integration</span>
+          <h2>ตำรา เอกสารแนะนำ งานวิจัยบูรณาการ และมาตรฐานไอซี</h2>
+          <p>รวบรวมแหล่งเรียนรู้ตามหมวดที่ 6 ของเอกสาร SK-OBE3 และตารางอ้างอิงไอซีลอจิกตระกูล 74LS</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>
+              <span class="card-icon" aria-hidden="true">📚</span>
+              ตำราและเอกสารหลัก + งานวิจัยบูรณาการ
+            </h3>
+            <ul class="resource-list">
+              <li>
+                <strong>ตำราหลัก (ภาษาไทย):</strong><br>
+                ลัญฉกร นิลทรัตน์. (2568). <em>เอกสารประกอบคำสอน ระบบดิจิตอลสำหรับอุตสาหกรรม (Digital Systems for Industrial)</em>. มหาวิทยาลัยราชภัฏสงขลา.
+              </li>
+              <li>
+                <strong>ตำราหลัก (ภาษาอังกฤษ):</strong><br>
+                Wakerly, J.F. (2018). <em>Digital Design: Principles and Practices</em> (5th ed.). Pearson Education.
+              </li>
+              <li>
+                <strong>งานวิจัยบูรณาการ 1:</strong><br>
+                ลัญฉกร นิลทรัตน์, สมศักดิ์ อรรคทิมากูล และศรัณย์ ณรงค์กูล. (2567). "การพัฒนาระบบควบคุมอัจฉริยะสำหรับโรงเรือนอนุบาลต้นกล้าเมล่อนญี่ปุ่น". <em>วารสารวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยมหาสารคาม</em>, 43(6), 320–331.
+              </li>
+              <li>
+                <strong>งานวิจัยบูรณาการ 2:</strong><br>
+                เสกสรร ชะนะ, ญาณวุฒิ นิลทรัตน์ และ ลัญฉกร นิลทรัตน์. (2567). "การพัฒนาเทคโนโลยีเพื่อชุมชนสำหรับตรวจสอบคุณภาพน้ำต้นทุนต่ำ". <em>การประชุมสัมมนาวิชาการรูปแบบพลังงานทดแทนสู่ชุมชนแห่งประเทศไทย ครั้งที่ 17</em>, เชียงใหม่.
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>
+              <span class="card-icon" aria-hidden="true">🔗</span>
+              แหล่งเรียนรู้ VHDL / FPGA และเอกสารรายวิชา
+            </h3>
+            <ul class="resource-list">
+              <li>
+                <strong>AMD / Xilinx FPGA Documentation:</strong><br>
+                <a href="https://www.xilinx.com" target="_blank" rel="noopener">https://www.xilinx.com</a> — ข้อมูลสถาปัตยกรรม FPGA และเครื่องมือ Vivado
+              </li>
+              <li>
+                <strong>Intel / Altera FPGA Documentation:</strong><br>
+                <a href="https://www.altera.com" target="_blank" rel="noopener">https://www.altera.com</a> — ข้อมูล FPGA Intel/Altera และ Quartus Prime
+              </li>
+              <li>
+                <strong>Nandland VHDL Tutorials:</strong><br>
+                <a href="https://www.nandland.com" target="_blank" rel="noopener">https://www.nandland.com</a> — บทเรียนการออกแบบ VHDL และ FPGA ออนไลน์
+              </li>
+              <li>
+                <strong>ดาวน์โหลดเอกสาร มคอ.3 ฉบับเต็ม:</strong><br>
+                <a href="SK-OBE3%205671311%20%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%94%E0%B8%B4%E0%B8%88%E0%B8%B4%E0%B8%95%E0%B8%AD%E0%B8%A5%E0%B8%AA%E0%B8%B3%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AD%E0%B8%B8%E0%B8%95%E0%B8%AA%E0%B8%B2%E0%B8%AB%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1.pdf" target="_blank" rel="noopener">
+                  SK-OBE3 5671311 ระบบดิจิตอลสำหรับอุตสาหกรรม.pdf
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:22px;">
+          <h3>
+            <span class="card-icon" aria-hidden="true">🔌</span>
+            สัญลักษณ์ลอจิกเกตพื้นฐานและไอซีมาตรฐานตระกูล 74LS ที่ใช้ในการเรียนการสอน
+          </h3>
+          <div class="ic-grid">
+            <div class="ic-card">
+              <svg viewBox="0 0 110 56" aria-hidden="true">
+                <line x1="8" y1="18" x2="32" y2="18" stroke="currentColor" stroke-width="2.2"/>
+                <line x1="8" y1="38" x2="32" y2="38" stroke="currentColor" stroke-width="2.2"/>
+                <path d="M32 10 H54 A18 18 0 0 1 54 46 H32 Z" fill="none" stroke="var(--primary)" stroke-width="2.5"/>
+                <line x1="72" y1="28" x2="100" y2="28" stroke="currentColor" stroke-width="2.2"/>
+              </svg>
+              <strong>AND • 74LS08</strong>
+              <span>Quad 2-Input AND</span>
+            </div>
+
+            <div class="ic-card">
+              <svg viewBox="0 0 110 56" aria-hidden="true">
+                <line x1="8" y1="18" x2="36" y2="18" stroke="currentColor" stroke-width="2.2"/>
+                <line x1="8" y1="38" x2="36" y2="38" stroke="currentColor" stroke-width="2.2"/>
+                <path d="M30 10 Q42 28 30 46 Q56 46 74 28 Q56 10 30 10 Z" fill="none" stroke="var(--primary)" stroke-width="2.5"/>
+                <line x1="74" y1="28" x2="100" y2="28" stroke="currentColor" stroke-width="2.2"/>
+              </svg>
+              <strong>OR • 74LS32</strong>
+              <span>Quad 2-Input OR</span>
+            </div>
+
+            <div class="ic-card">
+              <svg viewBox="0 0 110 56" aria-hidden="true">
+                <line x1="10" y1="28" x2="34" y2="28" stroke="currentColor" stroke-width="2.2"/>
+                <polygon points="34,12 34,44 68,28" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
+                <circle cx="73" cy="28" r="4.5" fill="none" stroke="var(--accent)" stroke-width="2.2"/>
+                <line x1="78" y1="28" x2="100" y2="28" stroke="currentColor" stroke-width="2.2"/>
+              </svg>
+              <strong>NOT • 74LS04</strong>
+              <span>Hex Inverter</span>
+            </div>
+
+            <div class="ic-card">
+              <svg viewBox="0 0 110 56" aria-hidden="true">
+                <line x1="8" y1="18" x2="32" y2="18" stroke="currentColor" stroke-width="2.2"/>
+                <line x1="8" y1="38" x2="32" y2="38" stroke="currentColor" stroke-width="2.2"/>
+                <path d="M32 10 H52 A18 18 0 0 1 52 46 H32 Z" fill="none" stroke="var(--amber)" stroke-width="2.5"/>
+                <circle cx="75" cy="28" r="4.5" fill="none" stroke="var(--amber)" stroke-width="2.2"/>
+                <line x1="80" y1="28" x2="100" y2="28" stroke="currentColor" stroke-width="2.2"/>
+              </svg>
+              <strong>NAND • 74LS00</strong>
+              <span>Universal Gate</span>
+            </div>
+
+            <div class="ic-card">
+              <svg viewBox="0 0 110 56" aria-hidden="true">
+                <line x1="8" y1="18" x2="36" y2="18" stroke="currentColor" stroke-width="2.2"/>
+                <line x1="8" y1="38" x2="36" y2="38" stroke="currentColor" stroke-width="2.2"/>
+                <path d="M30 10 Q42 28 30 46 Q54 46 70 28 Q54 10 30 10 Z" fill="none" stroke="var(--amber)" stroke-width="2.5"/>
+                <circle cx="75" cy="28" r="4.5" fill="none" stroke="var(--amber)" stroke-width="2.2"/>
+                <line x1="80" y1="28" x2="100" y2="28" stroke="currentColor" stroke-width="2.2"/>
+              </svg>
+              <strong>NOR • 74LS02</strong>
+              <span>Universal Gate</span>
+            </div>
+
+            <div class="ic-card">
+              <svg viewBox="0 0 110 56" aria-hidden="true">
+                <line x1="8" y1="18" x2="30" y2="18" stroke="currentColor" stroke-width="2.2"/>
+                <line x1="8" y1="38" x2="30" y2="38" stroke="currentColor" stroke-width="2.2"/>
+                <path d="M24 10 Q36 28 24 46" fill="none" stroke="var(--accent)" stroke-width="2.2"/>
+                <path d="M32 10 Q44 28 32 46 Q58 46 76 28 Q58 10 32 10 Z" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
+                <line x1="76" y1="28" x2="100" y2="28" stroke="currentColor" stroke-width="2.2"/>
+              </svg>
+              <strong>XOR • 74LS86</strong>
+              <span>Comparator / Parity</span>
+            </div>
+
+            <div class="ic-card">
+              <svg viewBox="0 0 110 56" aria-hidden="true">
+                <rect x="30" y="8" width="50" height="40" rx="4" fill="none" stroke="var(--primary)" stroke-width="2.4"/>
+                <path d="M30 34 L38 38 L30 42" fill="none" stroke="var(--amber)" stroke-width="2"/>
+                <text x="55" y="25" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10">D   Q</text>
+                <text x="55" y="40" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10">CLK Q'</text>
+              </svg>
+              <strong>D-FF • 74LS74</strong>
+              <span>Dual Edge-Triggered FF</span>
+            </div>
+
+            <div class="ic-card">
+              <svg viewBox="0 0 110 56" aria-hidden="true">
+                <rect x="26" y="8" width="58" height="40" rx="4" fill="none" stroke="var(--accent)" stroke-width="2.4"/>
+                <text x="55" y="26" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9.5">4-BIT</text>
+                <text x="55" y="40" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9.5">COUNTER</text>
+              </svg>
+              <strong>CNT • 74LS163</strong>
+              <span>Synchronous Counter</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       8. Contact & Footer
+       ====================================================================== -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>5671311 ระบบดิจิตอลสำหรับอุตสาหกรรม</h3>
+          <p>
+            Digital System for Industrial — รายวิชาเฉพาะด้าน หลักสูตรอุตสาหกรรมศาสตรบัณฑิต
+            สาขาวิชาเทคโนโลยีสารสนเทศและไอโอที (ต่อเนื่อง)<br>
+            คณะเทคโนโลยีอุตสาหกรรม มหาวิทยาลัยราชภัฏสงขลา
+          </p>
+        </div>
+
+        <div>
+          <h4>อาจารย์ผู้รับผิดชอบและผู้สอน</h4>
+          <p style="margin-bottom:8px;">
+            <strong>อาจารย์ผู้รับผิดชอบรายวิชา:</strong><br>
+            อ.ดร.ต่วนนูรีซันน์ สุกิจจานันท์
+          </p>
+          <p>
+            <strong>อาจารย์ผู้สอน:</strong><br>
+            ผศ.เสกสรร ชะนะ<br>
+            สถานที่เรียน: ตึก 74 ห้อง 74-506
+          </p>
+        </div>
+
+        <div>
+          <h4>การให้คำปรึกษาทางวิชาการ</h4>
+          <ul style="padding-left:18px; margin:0; display:grid; gap:6px; font-size:0.92rem;">
+            <li>ให้คำปรึกษารายบุคคล/รายกลุ่ม 1 ชม./สัปดาห์</li>
+            <li>แจ้งเวลาให้คำปรึกษาผ่านสื่อสังคมออนไลน์</li>
+            <li>จัดเวลาติว/ปรึกษาเพิ่มเติม 2 ชม. ก่อนสอบกลางภาคและปลายภาค</li>
+            <li>ติดต่อผ่านอีเมลหรือสื่อสังคมออนไลน์สำหรับข้อสงสัยเร่งด่วน</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2569 รายวิชา 5671311 ระบบดิจิตอลสำหรับอุตสาหกรรม • มรภ.สงขลา</span>
+        <span>จัดทำข้อมูลตามเอกสาร SK-OBE3 (26 มิถุนายน พ.ศ. 2569)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
